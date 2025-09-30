@@ -1,8 +1,4 @@
 terraform {
-  backend "gcs" {
-    bucket = "terraform-joel-bucket"
-    prefix = "terraform/state"
-  }
   required_version = "1.13.3"
 }
 
